@@ -1,1 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matcha Club</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
+    <header>
+        <nav class="navbar md:navbar-expand">
+            <div class="site-container nav-inner">
+
+                <a class="navbar-brand" href="index.html">MATCHA CLUB</a>
+
+                <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer" data-bs-target="#menu"
+                    aria-controls="menu" aria-label="Open menu">
+                    ☰
+                </button>
+
+                <dialog class="drawer drawer-end" id="menu" aria-label="Navigation menu">
+                    <div class="drawer-header">
+                        <button class="btn-close" type="button"
+                            data-bs-dismiss="drawer" aria-label="Close menu">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <div class="navbar-nav">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                            <a class="nav-link" href="detail.html">Details</a>
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </div>
+                    </div>
+                </dialog>
+
+                <div class="nav-tools">
+                    <button id="theme-button" type="button" aria-pressed="false">
+                        ☾ Dark mode
+                    </button>
+
+                    <span aria-live="polite">
+                        ♡ Saved: <span id="saved-count">0</span>
+                    </span>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <img src="images/banner.png" alt="Iced matcha with a bamboo whisk and matcha powder">
+
+            <div class="hero-content">
+                <p class="eyebrow">YOUR DAILY MATCHA RITUAL</p>
+
+                <h1>SLOW SIPS,<br>CITY STREETS.</h1>
+
+                <p>From timeless classics to unexpected flavours, discover your perfect matcha moment.</p>
+
+                <a href="#collection" class="btn-solid theme-primary">
+                    EXPLORE MATCHA
+                </a>
+            </div>
+        </section>
+
+        <section class="site-container collection" id="collection">
+
+            <p class="eyebrow">DISCOVER YOUR FAVOURITE</p>
+
+            <h2>The Matcha Collection</h2>
+
+            <p>Hand-whisked to order. Come find your new favourite.</p>
+
+            <div class="row" id="matcha-cards"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="site-container">
+
+            <div class="footer-content">
+                <div>
+                    <a class="footer-brand" href="index.html">MATCHA CLUB</a>
+                    <p>Made for the little moments.</p>
+                </div>
+
+                <nav aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="detail.html">Details</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+
+            <div class="copyright">© 2026 Matcha Club.</div>
+
+        </div>
+    </footer>
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
