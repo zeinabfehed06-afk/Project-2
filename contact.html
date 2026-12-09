@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matcha Club | Contact</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar md:navbar-expand">
+            <div class="site-container nav-inner">
+
+                <a class="navbar-brand" href="index.html">MATCHA CLUB</a>
+
+                <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer" data-bs-target="#menu"
+                    aria-controls="menu" aria-label="Open menu">
+                    ☰
+                </button>
+
+                <dialog class="drawer drawer-end" id="menu" aria-label="Navigation menu">
+                    <div class="drawer-header">
+                        <button class="btn-close" type="button"
+                            data-bs-dismiss="drawer" aria-label="Close menu">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <div class="navbar-nav">
+                            <a class="nav-link" href="index.html">Home</a>
+                            <a class="nav-link" href="detail.html">Details</a>
+                            <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                        </div>
+                    </div>
+                </dialog>
+
+                <div class="nav-tools">
+                    <button id="theme-button" type="button" aria-pressed="false">
+                        ☾ Dark mode
+                    </button>
+
+                    <span aria-live="polite">
+                        ♡ Saved: <span id="saved-count">0</span>
+                    </span>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="site-container page-section">
+
+    <p class="eyebrow">LET'S TALK MATCHA</p>
+
+    <h1>Contact Us</h1>
+
+    <p>Have a question about our matcha collection?
+        We would love to hear from you.</p>
+
+    <form id="contact-form" class="contact-form">
+
+        <div class="row">
+
+            <div class="col-12 md:col-6">
+                <label for="first-name">First name</label>
+
+                <input type="text" class="form-control"
+                    id="first-name" name="first-name" required>
+            </div>
+
+            <div class="col-12 md:col-6">
+                <label for="last-name">Last name</label>
+
+                <input type="text" class="form-control"
+                    id="last-name" name="last-name" required>
+            </div>
+
+        </div>
+
+        <label for="email">Email</label>
+
+        <input type="email" class="form-control"
+            id="email" name="email" required>
+
+        <label for="topic">Topic</label>
+
+        <select class="form-select" id="topic" name="topic" required>
+            <option value="">Choose a topic</option>
+            <option value="drinks">Matcha drinks</option>
+            <option value="ingredients">Ingredients</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="message">Message</label>
+
+        <textarea class="form-control" id="message"
+            name="message" maxlength="500"
+            aria-describedby="character-count"
+            required></textarea>
+
+        <p id="character-count" aria-live="polite">
+            0 / 500 characters
+        </p>
+
+        <div class="consent">
+
+            <input type="checkbox" id="consent"
+                name="consent" required>
+
+            <label for="consent">
+                I agree to be contacted about my inquiry.
+            </label>
+
+        </div>
+
+        <button type="submit" class="btn-solid theme-primary">
+            SEND MESSAGE
+        </button>
+
+    </form>
+
+    <dialog class="dialog" id="confirmation"
+        aria-labelledby="confirmation-title">
+
+        <div class="dialog-header">
+            <h2 id="confirmation-title">Thank you!</h2>
+        </div>
+
+        <div class="dialog-body">
+            <p>Your form has been completed successfully.</p>
+            <p>This is a demo website. No message was sent.</p>
+        </div>
+
+        <div class="dialog-footer">
+            <form method="dialog">
+                <button class="btn-solid theme-primary">
+                    Close
+                </button>
+            </form>
+        </div>
+
+    </dialog>
+
+</main>
+
+    <footer>
+        <div class="site-container">
+
+            <div class="footer-content">
+                <div>
+                    <a class="footer-brand" href="index.html">MATCHA CLUB</a>
+                    <p>Made for the little moments.</p>
+                </div>
+
+                <nav aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="detail.html">Details</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+
+            <div class="copyright">© 2026 Matcha Club.</div>
+
+        </div>
+    </footer>
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -354,3 +354,47 @@ footer {
     padding: 16px;
     cursor: pointer;
 }
+/* Contact page */
+
+.contact-form {
+    max-width: 800px;
+    margin: 32px auto;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.contact-form input:not([type="checkbox"]),
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--button-radius);
+    background: var(--white);
+    color: var(--text);
+}
+
+.contact-form textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+#character-count {
+    font-size: 14px;
+    text-align: right;
+}
+
+.consent {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 24px 0;
+}
+
+.consent label {
+    margin: 0;
+}
