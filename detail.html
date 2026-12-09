@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matcha Club | Details</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar md:navbar-expand">
+            <div class="site-container nav-inner">
+
+                <a class="navbar-brand" href="index.html">MATCHA CLUB</a>
+
+                <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer" data-bs-target="#menu"
+                    aria-controls="menu" aria-label="Open menu">
+                    ☰
+                </button>
+
+                <dialog class="drawer drawer-end" id="menu" aria-label="Navigation menu">
+                    <div class="drawer-header">
+                        <button class="btn-close" type="button"
+                            data-bs-dismiss="drawer" aria-label="Close menu">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <div class="navbar-nav">
+                            <a class="nav-link" href="index.html">Home</a>
+                            <a class="nav-link active" aria-current="page" href="detail.html">Details</a>
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </div>
+                    </div>
+                </dialog>
+
+                <div class="nav-tools">
+                    <button id="theme-button" type="button" aria-pressed="false">
+                        ☾ Dark mode
+                    </button>
+
+                    <span aria-live="polite">
+                        ♡ Saved: <span id="saved-count">0</span>
+                    </span>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="site-container page-section">
+
+    <a href="index.html">← Back to collection</a>
+
+    <p class="eyebrow mt-4">DISCOVER YOUR FAVOURITE</p>
+
+    <h1 id="detail-title">Classic Matcha</h1>
+
+    <p class="lead" id="detail-description"></p>
+
+    <div class="row mt-4">
+
+        <section class="col-12 md:col-8">
+
+            <h2>Overview</h2>
+
+            <img id="detail-image" class="detail-image"
+                src="images/iced_matcha.png"
+                alt="Classic iced matcha">
+
+            <p>Enjoy a freshly prepared matcha made for your everyday moments.</p>
+
+            <p id="extra-text" hidden>
+                Our collection brings together traditional matcha
+                and modern flavours. Each drink offers a different
+                way to enjoy your favourite green tea.
+            </p>
+
+            <button type="button" id="read-more"
+                class="btn-outline theme-primary"
+                aria-expanded="false" aria-controls="extra-text">
+                Read more
+            </button>
+
+            <h2 class="mt-5">What makes it special?</h2>
+
+            <ul>
+                <li>Hand-whisked matcha</li>
+                <li>Simple ingredients</li>
+                <li>Made to order</li>
+            </ul>
+
+            <h2 class="mt-5">Frequently asked questions</h2>
+
+            <div class="accordion">
+
+                <details class="accordion-item" name="matcha-faq">
+                    <summary class="accordion-header">
+                        What is matcha?
+                    </summary>
+
+                    <div class="accordion-body">
+                        Matcha is a fine powder made from green tea leaves.
+                    </div>
+                </details>
+
+                <details class="accordion-item" name="matcha-faq">
+                    <summary class="accordion-header">
+                        Does matcha contain caffeine?
+                    </summary>
+
+                    <div class="accordion-body">
+                        Yes, matcha naturally contains caffeine.
+                    </div>
+                </details>
+
+                <details class="accordion-item" name="matcha-faq">
+                    <summary class="accordion-header">
+                        Can I choose a different milk?
+                    </summary>
+
+                    <div class="accordion-body">
+                        Contact us to learn about available milk options.
+                    </div>
+                </details>
+
+            </div>
+
+        </section>
+
+        <aside class="col-12 md:col-4">
+
+            <div class="detail-sidebar">
+
+                <h2>Drink details</h2>
+
+                <p>
+                    <strong>Category:</strong>
+                    <span id="detail-category"></span>
+                </p>
+
+                <p>
+                    <strong>Ingredients:</strong>
+                    <span id="detail-ingredients"></span>
+                </p>
+
+                <p>
+                    <strong>Served:</strong>
+                    <span id="detail-temperature"></span>
+                </p>
+
+                <div class="info-grid">
+                    <div>Freshly made</div>
+                    <div>Hand-whisked</div>
+                    <div>Green tea</div>
+                    <div>Made to order</div>
+                </div>
+
+                <a href="contact.html"
+                    class="btn-solid theme-primary mt-4">
+                    CONTACT US
+                </a>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+    <footer>
+        <div class="site-container">
+
+            <div class="footer-content">
+                <div>
+                    <a class="footer-brand" href="index.html">MATCHA CLUB</a>
+                    <p>Made for the little moments.</p>
+                </div>
+
+                <nav aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="detail.html">Details</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+
+            <div class="copyright">© 2026 Matcha Club.</div>
+
+        </div>
+    </footer>
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

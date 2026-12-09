@@ -308,3 +308,49 @@ footer {
     border-top: 1px solid #829653;
     font-size: 12px;
 }
+
+
+
+
+.page-section {
+    padding-top: 64px;
+    padding-bottom: 80px;
+}
+
+.detail-image {
+    width: 100%;
+    max-width: 480px;
+    border-radius: var(--card-radius);
+    margin: 24px 0;
+}
+
+.detail-sidebar {
+    background: var(--beige);
+    padding: 24px;
+    border-radius: var(--card-radius);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.info-grid div {
+    background: var(--sage);
+    color: #26352D;
+    border-radius: var(--button-radius);
+    padding: 16px;
+    text-align: center;
+}
+
+.accordion {
+    margin-top: 24px;
+    margin-bottom: 32px;
+}
+
+.accordion-header {
+    padding: 16px;
+    cursor: pointer;
+}
