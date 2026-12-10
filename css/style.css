@@ -78,7 +78,7 @@ button {
     padding-right: var(--margin);
 }
 
-/* Navigation */
+
 
 header {
     border-bottom: 1px solid var(--border);
@@ -126,7 +126,7 @@ header {
     font: inherit;
 }
 
-/* Banner */
+
 
 .hero {
     position: relative;
@@ -168,7 +168,7 @@ header {
     margin-bottom: 8px;
 }
 
-/* Buttons */
+
 
 .btn-solid,
 .btn-outline {
@@ -198,7 +198,7 @@ header {
     opacity: 0.85;
 }
 
-/* Matcha collection */
+
 
 .collection {
     padding-top: 80px;
@@ -271,7 +271,7 @@ header {
     color: var(--white);
 }
 
-/* Footer */
+
 
 footer {
     background: #12372A;
@@ -354,7 +354,7 @@ footer {
     padding: 16px;
     cursor: pointer;
 }
-/* Contact page */
+
 
 .contact-form {
     max-width: 800px;
@@ -397,4 +397,142 @@ footer {
 
 .consent label {
     margin: 0;
+}
+[data-bs-theme="dark"] {
+    --cream: #18251F;
+    --green: #DCE3D2;
+    --text: #FAF8F2;
+    --beige: #26352D;
+    --white: #18251F;
+    --border: #637268;
+
+    --bs-primary-base: #DCE3D2;
+    --bs-primary-bg: #DCE3D2;
+    --bs-primary-fg: #DCE3D2;
+    --bs-primary-border: #DCE3D2;
+    --bs-primary-contrast: #18251F;
+}
+
+[data-bs-theme="dark"] .hero-content {
+    background: var(--cream);
+    padding: 24px;
+    border-radius: var(--card-radius);
+}
+
+
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--matcha);
+    outline-offset: 3px;
+}
+
+
+
+@media (max-width: 1199px) {
+
+    .site-container {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .hero-content {
+        left: 40px;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .hero > img {
+        height: 470px;
+    }
+
+}
+
+
+
+@media (max-width: 767px) {
+
+    .site-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .nav-tools {
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 16px;
+    }
+
+    .hero > img {
+        height: 220px;
+        object-position: right center;
+    }
+
+    .hero-content {
+        position: static;
+        transform: none;
+        width: 100%;
+        padding: 24px 20px 32px;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+        margin: 12px 0;
+    }
+
+    .hero .btn-solid {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .collection {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    #matcha-cards {
+        margin-top: 24px;
+        row-gap: 32px;
+    }
+
+    .page-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .detail-sidebar {
+        margin-top: 24px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-content nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    footer {
+        padding: 40px 0 24px;
+    }
+
 }
