@@ -117,3 +117,81 @@ for (const button of saveButtons) {
 }
 
 updateSavedCount();
+
+function showDetails() {
+    const params = new URLSearchParams(window.location.search);
+    const id = Number(params.get("id"));
+
+    let selectedMatcha = matchas[0];
+
+    for (const matcha of matchas) {
+        if (matcha.id === id) {
+            selectedMatcha = matcha;
+        }
+    }
+
+    document.getElementById("detail-title").textContent = selectedMatcha.title;
+
+    document.getElementById("detail-description").textContent = selectedMatcha.description;
+
+    document.getElementById("detail-image").src = selectedMatcha.image;
+
+    document.getElementById("detail-image").alt = selectedMatcha.title;
+
+    document.getElementById("detail-category").textContent = selectedMatcha.category;
+
+    document.getElementById("detail-ingredients").textContent = selectedMatcha.ingredients;
+
+    document.getElementById("detail-temperature").textContent = selectedMatcha.temperature;
+}
+
+function toggleReadMore() {
+    const extraText = document.getElementById("extra-text");
+    const readMore = document.getElementById("read-more");
+
+    if (extraText.hidden) {
+        extraText.hidden = false;
+        readMore.textContent = "Show less";
+        readMore.setAttribute("aria-expanded", "true");
+    } else {
+        extraText.hidden = true;
+        readMore.textContent = "Read more";
+        readMore.setAttribute("aria-expanded", "false");
+    }
+}
+
+const readMore = document.getElementById("read-more");
+
+if (readMore) {
+    showDetails();
+    readMore.addEventListener("click", toggleReadMore);
+}
+
+function updateCharacterCount() {
+    const message = document.getElementById("message");
+
+    document.getElementById("character-count").textContent =
+        message.value.length + " / 500 characters";
+}
+
+const message = document.getElementById("message");
+
+if (message) {
+    message.addEventListener("input", updateCharacterCount);
+}
+
+function submitForm(event) {
+    event.preventDefault();
+
+    document.getElementById("confirmation").showModal();
+
+    document.getElementById("contact-form").reset();
+
+    updateCharacterCount();
+}
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", submitForm);
+}
