@@ -37,3 +37,83 @@ function renderCards() {
 if (cards) {
     renderCards();
 }
+const themeButton = document.getElementById("theme-button");
+const savedCount = document.getElementById("saved-count");
+
+let savedItems = JSON.parse(localStorage.getItem("savedItems") || "[]");
+
+
+function setTheme(theme) {
+    document.documentElement.setAttribute("data-bs-theme", theme);
+
+    if (theme === "dark") {
+        themeButton.textContent = "☀ Light mode";
+        themeButton.setAttribute("aria-pressed", "true");
+    } else {
+        themeButton.textContent = "☾ Dark mode";
+        themeButton.setAttribute("aria-pressed", "false");
+    }
+
+    localStorage.setItem("theme", theme);
+}
+
+
+function toggleTheme() {
+    const theme = document.documentElement.getAttribute("data-bs-theme");
+
+    if (theme === "light") {
+        setTheme("dark");
+    } else {
+        setTheme("light");
+    }
+}
+
+setTheme(localStorage.getItem("theme") || "light");
+
+themeButton.addEventListener("click", toggleTheme);
+
+
+function updateSavedCount() {
+    savedCount.textContent = savedItems.length;
+}
+
+function updateSaveButton(button) {
+    const id = Number(button.dataset.id);
+
+    if (savedItems.includes(id)) {
+        button.textContent = "♥ SAVED";
+        button.classList.add("saved");
+        button.setAttribute("aria-pressed", "true");
+    } else {
+        button.textContent = "♡ SAVE";
+        button.classList.remove("saved");
+        button.setAttribute("aria-pressed", "false");
+    }
+}
+
+
+function toggleSave(event) {
+    const button = event.currentTarget;
+    const id = Number(button.dataset.id);
+
+    if (savedItems.includes(id)) {
+        const index = savedItems.indexOf(id);
+        savedItems.splice(index, 1);
+    } else {
+        savedItems.push(id);
+    }
+
+    localStorage.setItem("savedItems", JSON.stringify(savedItems));
+
+    updateSaveButton(button);
+    updateSavedCount();
+}
+
+const saveButtons = document.querySelectorAll(".save-button");
+
+for (const button of saveButtons) {
+    updateSaveButton(button);
+    button.addEventListener("click", toggleSave);
+}
+
+updateSavedCount();
